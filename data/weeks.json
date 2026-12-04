@@ -2418,13 +2418,13 @@
      "id": "w13-8",
      "who": "Orion",
      "game": "dal-sea",
-     "text": "Jaxon Smith-Njigba o100 receiving yds",
+     "text": "Jaxon Smith-Njigba 100+ receiving yds",
      "status": "pending",
      "spec": {
       "kind": "player",
       "player": "Jaxon Smith-Njigba",
       "stat": "recYds",
-      "op": ">",
+      "op": ">=",
       "line": 100
      }
     },
