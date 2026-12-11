@@ -2238,7 +2238,7 @@
   {
    "week": 13,
    "driver": "Nick",
-   "complete": false,
+   "complete": true,
    "games": [
     {
      "id": "kc-lar",
@@ -2246,7 +2246,11 @@
      "home": "LAR",
      "window": "Thursday night",
      "order": 1,
-     "kickoff": "Thu 8:15 PM"
+     "kickoff": "Thu 8:15 PM",
+     "status": "final",
+     "awayScore": 17,
+     "homeScore": 10,
+     "ot": false
     },
     {
      "id": "det-atl",
@@ -2254,7 +2258,11 @@
      "home": "ATL",
      "window": "Sunday 1:00 PM",
      "order": 1,
-     "kickoff": "Sun 1:00 PM"
+     "kickoff": "Sun 1:00 PM",
+     "status": "final",
+     "awayScore": 20,
+     "homeScore": 12,
+     "ot": false
     },
     {
      "id": "jax-chi",
@@ -2262,7 +2270,11 @@
      "home": "CHI",
      "window": "Sunday 1:00 PM",
      "order": 2,
-     "kickoff": "Sun 1:00 PM"
+     "kickoff": "Sun 1:00 PM",
+     "status": "final",
+     "awayScore": 9,
+     "homeScore": 27,
+     "ot": false
     },
     {
      "id": "cin-cle",
@@ -2270,7 +2282,11 @@
      "home": "CLE",
      "window": "Sunday 1:00 PM",
      "order": 3,
-     "kickoff": "Sun 1:00 PM"
+     "kickoff": "Sun 1:00 PM",
+     "status": "final",
+     "awayScore": 10,
+     "homeScore": 27,
+     "ot": false
     },
     {
      "id": "was-ten",
@@ -2278,7 +2294,11 @@
      "home": "TEN",
      "window": "Sunday 1:00 PM",
      "order": 4,
-     "kickoff": "Sun 1:00 PM"
+     "kickoff": "Sun 1:00 PM",
+     "status": "final",
+     "awayScore": 20,
+     "homeScore": 27,
+     "ot": false
     },
     {
      "id": "gb-no",
@@ -2286,7 +2306,11 @@
      "home": "NO",
      "window": "Sunday 1:00 PM",
      "order": 5,
-     "kickoff": "Sun 1:00 PM"
+     "kickoff": "Sun 1:00 PM",
+     "status": "final",
+     "awayScore": 33,
+     "homeScore": 20,
+     "ot": false
     },
     {
      "id": "sf-nyg",
@@ -2294,7 +2318,11 @@
      "home": "NYG",
      "window": "Sunday 1:00 PM",
      "order": 6,
-     "kickoff": "Sun 1:00 PM"
+     "kickoff": "Sun 1:00 PM",
+     "status": "final",
+     "awayScore": 33,
+     "homeScore": 23,
+     "ot": false
     },
     {
      "id": "lac-tb",
@@ -2302,7 +2330,11 @@
      "home": "TB",
      "window": "Sunday 1:00 PM",
      "order": 7,
-     "kickoff": "Sun 1:00 PM"
+     "kickoff": "Sun 1:00 PM",
+     "status": "final",
+     "awayScore": 12,
+     "homeScore": 20,
+     "ot": false
     },
     {
      "id": "car-min",
@@ -2310,7 +2342,11 @@
      "home": "MIN",
      "window": "Sunday 4:25 PM",
      "order": 1,
-     "kickoff": "Sun 4:25 PM"
+     "kickoff": "Sun 4:25 PM",
+     "status": "final",
+     "awayScore": 17,
+     "homeScore": 30,
+     "ot": false
     },
     {
      "id": "dal-sea",
@@ -2318,7 +2354,11 @@
      "home": "SEA",
      "window": "Monday night",
      "order": 1,
-     "kickoff": "Mon 8:15 PM"
+     "kickoff": "Mon 8:15 PM",
+     "status": "final",
+     "awayScore": 10,
+     "homeScore": 36,
+     "ot": false
     }
    ],
    "bets": [
@@ -2327,124 +2367,525 @@
      "who": "Liam",
      "game": "sf-nyg",
      "text": "Christian McCaffrey anytime TD",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "player",
       "player": "Christian McCaffrey",
       "stat": "totalTD",
       "op": ">=",
       "line": 1
-     }
+     },
+     "progress": {
+      "current": 1,
+      "line": 1,
+      "unit": "TD",
+      "cleared": true
+     },
+     "detail": "1 TD"
     },
     {
      "id": "w13-2",
      "who": "Liam",
      "game": "gb-no",
      "text": "Packers ML",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "ml",
       "team": "GB"
-     }
+     },
+     "detail": "Won 33–20"
     },
     {
      "id": "w13-3",
      "who": "Neil",
      "game": "gb-no",
      "text": "Christian Watson 60+ receiving yds",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "player",
       "player": "Christian Watson",
       "stat": "recYds",
       "op": ">=",
       "line": 60
-     }
+     },
+     "progress": {
+      "current": 103,
+      "line": 60,
+      "unit": "yds",
+      "cleared": true
+     },
+     "detail": "4 rec, 103 yds, 1 TD"
     },
     {
      "id": "w13-4",
      "who": "Neil",
      "game": "was-ten",
      "text": "Chig Okonkwo 4+ receptions",
-     "status": "pending",
+     "status": "miss",
      "spec": {
       "kind": "player",
       "player": "Chig Okonkwo",
       "stat": "rec",
       "op": ">=",
       "line": 4
-     }
+     },
+     "progress": {
+      "current": 2,
+      "line": 4,
+      "unit": "rec",
+      "cleared": false
+     },
+     "detail": "2 rec, 12 yds"
     },
     {
      "id": "w13-5",
      "who": "Cav",
      "game": "cin-cle",
      "text": "Quinshon Judkins o58.5 rush + rec yds",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "player",
       "player": "Quinshon Judkins",
       "stat": "scrimYds",
       "op": ">",
       "line": 58.5
-     }
+     },
+     "progress": {
+      "current": 84,
+      "line": 58.5,
+      "unit": "yds",
+      "cleared": true
+     },
+     "detail": "57 rush + 27 rec yds"
     },
     {
      "id": "w13-6",
      "who": "Cav",
      "game": "was-ten",
      "text": "Commanders -4.5",
-     "status": "pending",
+     "status": "miss",
      "spec": {
       "kind": "spread",
       "team": "WAS",
       "line": -4.5
-     }
+     },
+     "detail": "20–27, not covering"
     },
     {
      "id": "w13-7",
      "who": "Orion",
      "game": "kc-lar",
      "text": "Patrick Mahomes 245+ passing yds",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "player",
       "player": "Patrick Mahomes",
       "stat": "passYds",
       "op": ">=",
       "line": 245
-     }
+     },
+     "progress": {
+      "current": 315,
+      "line": 245,
+      "unit": "yds",
+      "cleared": true
+     },
+     "detail": "315 pass yds, 0 TD"
     },
     {
      "id": "w13-8",
      "who": "Orion",
      "game": "dal-sea",
      "text": "Jaxon Smith-Njigba 100+ receiving yds",
-     "status": "pending",
+     "status": "miss",
      "spec": {
       "kind": "player",
       "player": "Jaxon Smith-Njigba",
       "stat": "recYds",
       "op": ">=",
       "line": 100
-     }
+     },
+     "progress": {
+      "current": 32,
+      "line": 100,
+      "unit": "yds",
+      "cleared": false
+     },
+     "detail": "2 rec, 32 yds"
     },
     {
      "id": "w13-9",
      "who": "Nick",
      "game": "det-atl",
      "text": "Lions -3",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "spread",
       "team": "DET",
       "line": -3
-     }
+     },
+     "detail": "20–12, covering"
     },
     {
      "id": "w13-10",
      "who": "Nick",
      "game": "lac-tb",
+     "text": "Bucky Irving anytime TD",
+     "status": "hit",
+     "spec": {
+      "kind": "player",
+      "player": "Bucky Irving",
+      "stat": "totalTD",
+      "op": ">=",
+      "line": 1
+     },
+     "progress": {
+      "current": 1,
+      "line": 1,
+      "unit": "TD",
+      "cleared": true
+     },
+     "detail": "1 TD"
+    },
+    {
+     "id": "w13-11",
+     "who": "Hawth",
+     "game": "det-atl",
+     "text": "Bijan Robinson anytime TD",
+     "status": "miss",
+     "spec": {
+      "kind": "player",
+      "player": "Bijan Robinson",
+      "stat": "totalTD",
+      "op": ">=",
+      "line": 1
+     },
+     "progress": {
+      "current": 0,
+      "line": 1,
+      "unit": "TD",
+      "cleared": false
+     },
+     "detail": "No TD"
+    },
+    {
+     "id": "w13-12",
+     "who": "Hawth",
+     "game": "jax-chi",
+     "text": "Bears ML",
+     "status": "hit",
+     "spec": {
+      "kind": "ml",
+      "team": "CHI"
+     },
+     "detail": "Won 27–9"
+    },
+    {
+     "id": "w13-13",
+     "who": "Jack",
+     "game": "sf-nyg",
+     "text": "George Kittle 40+ receiving yds",
+     "status": "hit",
+     "spec": {
+      "kind": "player",
+      "player": "George Kittle",
+      "stat": "recYds",
+      "op": ">=",
+      "line": 40
+     },
+     "progress": {
+      "current": 58,
+      "line": 40,
+      "unit": "yds",
+      "cleared": true
+     },
+     "detail": "3 rec, 58 yds, 1 TD"
+    },
+    {
+     "id": "w13-14",
+     "who": "Jack",
+     "game": "car-min",
+     "text": "Chuba Hubbard 80+ rush + rec yds",
+     "status": "hit",
+     "spec": {
+      "kind": "player",
+      "player": "Chuba Hubbard",
+      "stat": "scrimYds",
+      "op": ">=",
+      "line": 80
+     },
+     "progress": {
+      "current": 92,
+      "line": 80,
+      "unit": "yds",
+      "cleared": true
+     },
+     "detail": "51 rush + 41 rec yds"
+    },
+    {
+     "id": "w13-15",
+     "who": "Jules",
+     "game": "gb-no",
+     "text": "Spencer Rattler 1+ INT",
+     "status": "hit",
+     "spec": {
+      "kind": "player",
+      "player": "Spencer Rattler",
+      "stat": "passInt",
+      "op": ">=",
+      "line": 1
+     },
+     "progress": {
+      "current": 1,
+      "line": 1,
+      "unit": "INT",
+      "cleared": true
+     },
+     "detail": "114 pass yds, 1 INT"
+    },
+    {
+     "id": "w13-16",
+     "who": "Jules",
+     "game": "cin-cle",
+     "text": "Bengals ML",
+     "status": "miss",
+     "spec": {
+      "kind": "ml",
+      "team": "CIN"
+     },
+     "detail": "Lost 10–27"
+    }
+   ],
+   "updatedAt": "2026-12-11T19:55:00.000Z"
+  },
+  {
+   "week": 14,
+   "complete": false,
+   "games": [
+    {
+     "id": "hou-was",
+     "away": "HOU",
+     "home": "WAS",
+     "window": "Sunday 1:00 PM",
+     "order": 1,
+     "kickoff": "Sun 1:00 PM"
+    },
+    {
+     "id": "kc-cin",
+     "away": "KC",
+     "home": "CIN",
+     "window": "Sunday 1:00 PM",
+     "order": 2,
+     "kickoff": "Sun 1:00 PM"
+    },
+    {
+     "id": "chi-mia",
+     "away": "CHI",
+     "home": "MIA",
+     "window": "Sunday 1:00 PM",
+     "order": 3,
+     "kickoff": "Sun 1:00 PM"
+    },
+    {
+     "id": "den-nyj",
+     "away": "DEN",
+     "home": "NYJ",
+     "window": "Sunday 1:00 PM",
+     "order": 4,
+     "kickoff": "Sun 1:00 PM"
+    },
+    {
+     "id": "no-car",
+     "away": "NO",
+     "home": "CAR",
+     "window": "Sunday 1:00 PM",
+     "order": 5,
+     "kickoff": "Sun 1:00 PM"
+    },
+    {
+     "id": "tb-bal",
+     "away": "TB",
+     "home": "BAL",
+     "window": "Sunday 1:00 PM",
+     "order": 6,
+     "kickoff": "Sun 1:00 PM"
+    },
+    {
+     "id": "lac-lv",
+     "away": "LAC",
+     "home": "LV",
+     "window": "Sunday 4:05 PM",
+     "order": 1,
+     "kickoff": "Sun 4:05 PM"
+    },
+    {
+     "id": "lar-sf",
+     "away": "LAR",
+     "home": "SF",
+     "window": "Sunday 4:25 PM",
+     "order": 1,
+     "kickoff": "Sun 4:25 PM"
+    },
+    {
+     "id": "nyg-sea",
+     "away": "NYG",
+     "home": "SEA",
+     "window": "Sunday 4:25 PM",
+     "order": 2,
+     "kickoff": "Sun 4:25 PM"
+    },
+    {
+     "id": "buf-gb",
+     "away": "BUF",
+     "home": "GB",
+     "window": "Sunday night",
+     "order": 1,
+     "kickoff": "Sun 8:20 PM"
+    }
+   ],
+   "bets": [
+    {
+     "id": "w14-1",
+     "who": "Liam",
+     "game": "no-car",
+     "text": "Panthers ML",
+     "status": "pending",
+     "spec": {
+      "kind": "ml",
+      "team": "CAR"
+     }
+    },
+    {
+     "id": "w14-2",
+     "who": "Liam",
+     "game": "hou-was",
+     "text": "Texans ML",
+     "status": "pending",
+     "spec": {
+      "kind": "ml",
+      "team": "HOU"
+     }
+    },
+    {
+     "id": "w14-3",
+     "who": "Hawth",
+     "game": "lac-lv",
+     "text": "Ashton Jeanty 20+ receiving yds",
+     "status": "pending",
+     "spec": {
+      "kind": "player",
+      "player": "Ashton Jeanty",
+      "stat": "recYds",
+      "op": ">=",
+      "line": 20
+     }
+    },
+    {
+     "id": "w14-4",
+     "who": "Hawth",
+     "game": "buf-gb",
+     "text": "Bills ML",
+     "status": "pending",
+     "spec": {
+      "kind": "ml",
+      "team": "BUF"
+     }
+    },
+    {
+     "id": "w14-5",
+     "who": "Cav",
+     "game": "kc-cin",
+     "text": "Joe Burrow o1.5 passing TDs",
+     "status": "pending",
+     "spec": {
+      "kind": "player",
+      "player": "Joe Burrow",
+      "stat": "passTD",
+      "op": ">",
+      "line": 1.5
+     }
+    },
+    {
+     "id": "w14-6",
+     "who": "Cav",
+     "game": "chi-mia",
+     "text": "Kyle Monangai anytime TD",
+     "status": "pending",
+     "spec": {
+      "kind": "player",
+      "player": "Kyle Monangai",
+      "stat": "totalTD",
+      "op": ">=",
+      "line": 1
+     }
+    },
+    {
+     "id": "w14-7",
+     "who": "Orion",
+     "game": "den-nyj",
+     "text": "Broncos ML",
+     "status": "pending",
+     "spec": {
+      "kind": "ml",
+      "team": "DEN"
+     }
+    },
+    {
+     "id": "w14-8",
+     "who": "Orion",
+     "game": "kc-cin",
+     "text": "Chiefs/Bengals o47.5",
+     "status": "pending",
+     "spec": {
+      "kind": "total",
+      "side": "over",
+      "line": 47.5
+     }
+    },
+    {
+     "id": "w14-9",
+     "who": "Jules",
+     "game": "lar-sf",
+     "text": "Christian McCaffrey o3.5 receptions",
+     "status": "pending",
+     "spec": {
+      "kind": "player",
+      "player": "Christian McCaffrey",
+      "stat": "rec",
+      "op": ">",
+      "line": 3.5
+     }
+    },
+    {
+     "id": "w14-10",
+     "who": "Jules",
+     "game": "chi-mia",
+     "text": "Bears/Dolphins o40.5",
+     "status": "pending",
+     "spec": {
+      "kind": "total",
+      "side": "over",
+      "line": 40.5
+     }
+    },
+    {
+     "id": "w14-11",
+     "who": "Nick",
+     "game": "hou-was",
+     "text": "Nico Collins 60+ receiving yds",
+     "status": "pending",
+     "spec": {
+      "kind": "player",
+      "player": "Nico Collins",
+      "stat": "recYds",
+      "op": ">=",
+      "line": 60
+     }
+    },
+    {
+     "id": "w14-12",
+     "who": "Nick",
+     "game": "tb-bal",
      "text": "Bucky Irving anytime TD",
      "status": "pending",
      "spec": {
@@ -2456,81 +2897,59 @@
      }
     },
     {
-     "id": "w13-11",
-     "who": "Hawth",
-     "game": "det-atl",
-     "text": "Bijan Robinson anytime TD",
+     "id": "w14-13",
+     "who": "Neil",
+     "game": "nyg-sea",
+     "text": "Zach Charbonnet anytime TD",
      "status": "pending",
      "spec": {
       "kind": "player",
-      "player": "Bijan Robinson",
+      "player": "Zach Charbonnet",
       "stat": "totalTD",
       "op": ">=",
       "line": 1
      }
     },
     {
-     "id": "w13-12",
-     "who": "Hawth",
-     "game": "jax-chi",
-     "text": "Bears ML",
-     "status": "pending",
-     "spec": {
-      "kind": "ml",
-      "team": "CHI"
-     }
-    },
-    {
-     "id": "w13-13",
-     "who": "Jack",
-     "game": "sf-nyg",
-     "text": "George Kittle 40+ receiving yds",
+     "id": "w14-14",
+     "who": "Neil",
+     "game": "den-nyj",
+     "text": "Jonah Coleman anytime TD",
      "status": "pending",
      "spec": {
       "kind": "player",
-      "player": "George Kittle",
+      "player": "Jonah Coleman",
+      "stat": "totalTD",
+      "op": ">=",
+      "line": 1
+     }
+    },
+    {
+     "id": "w14-15",
+     "who": "Jack",
+     "game": "chi-mia",
+     "text": "Rome Odunze 40+ receiving yds",
+     "status": "pending",
+     "spec": {
+      "kind": "player",
+      "player": "Rome Odunze",
       "stat": "recYds",
       "op": ">=",
       "line": 40
      }
     },
     {
-     "id": "w13-14",
+     "id": "w14-16",
      "who": "Jack",
-     "game": "car-min",
-     "text": "Chuba Hubbard 80+ rush + rec yds",
+     "game": "den-nyj",
+     "text": "RJ Harvey o3.5 receptions",
      "status": "pending",
      "spec": {
       "kind": "player",
-      "player": "Chuba Hubbard",
-      "stat": "scrimYds",
-      "op": ">=",
-      "line": 80
-     }
-    },
-    {
-     "id": "w13-15",
-     "who": "Jules",
-     "game": "gb-no",
-     "text": "Spencer Rattler 1+ INT",
-     "status": "pending",
-     "spec": {
-      "kind": "player",
-      "player": "Spencer Rattler",
-      "stat": "passInt",
-      "op": ">=",
-      "line": 1
-     }
-    },
-    {
-     "id": "w13-16",
-     "who": "Jules",
-     "game": "cin-cle",
-     "text": "Bengals ML",
-     "status": "pending",
-     "spec": {
-      "kind": "ml",
-      "team": "CIN"
+      "player": "RJ Harvey",
+      "stat": "rec",
+      "op": ">",
+      "line": 3.5
      }
     }
    ]
