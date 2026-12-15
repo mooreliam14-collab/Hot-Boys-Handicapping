@@ -2661,7 +2661,7 @@
   {
    "week": 14,
    "driver": "Cav",
-   "complete": false,
+   "complete": true,
    "games": [
     {
      "id": "hou-was",
@@ -2669,7 +2669,11 @@
      "home": "WAS",
      "window": "Sunday 1:00 PM",
      "order": 1,
-     "kickoff": "Sun 1:00 PM"
+     "kickoff": "Sun 1:00 PM",
+     "status": "final",
+     "awayScore": 19,
+     "homeScore": 22,
+     "ot": true
     },
     {
      "id": "kc-cin",
@@ -2677,7 +2681,11 @@
      "home": "CIN",
      "window": "Sunday 1:00 PM",
      "order": 2,
-     "kickoff": "Sun 1:00 PM"
+     "kickoff": "Sun 1:00 PM",
+     "status": "final",
+     "awayScore": 20,
+     "homeScore": 30,
+     "ot": false
     },
     {
      "id": "chi-mia",
@@ -2685,7 +2693,11 @@
      "home": "MIA",
      "window": "Sunday 1:00 PM",
      "order": 3,
-     "kickoff": "Sun 1:00 PM"
+     "kickoff": "Sun 1:00 PM",
+     "status": "final",
+     "awayScore": 29,
+     "homeScore": 23,
+     "ot": false
     },
     {
      "id": "den-nyj",
@@ -2693,7 +2705,11 @@
      "home": "NYJ",
      "window": "Sunday 1:00 PM",
      "order": 4,
-     "kickoff": "Sun 1:00 PM"
+     "kickoff": "Sun 1:00 PM",
+     "status": "final",
+     "awayScore": 24,
+     "homeScore": 22,
+     "ot": false
     },
     {
      "id": "no-car",
@@ -2701,7 +2717,11 @@
      "home": "CAR",
      "window": "Sunday 1:00 PM",
      "order": 5,
-     "kickoff": "Sun 1:00 PM"
+     "kickoff": "Sun 1:00 PM",
+     "status": "final",
+     "awayScore": 35,
+     "homeScore": 52,
+     "ot": false
     },
     {
      "id": "tb-bal",
@@ -2709,7 +2729,11 @@
      "home": "BAL",
      "window": "Sunday 1:00 PM",
      "order": 6,
-     "kickoff": "Sun 1:00 PM"
+     "kickoff": "Sun 1:00 PM",
+     "status": "final",
+     "awayScore": 33,
+     "homeScore": 32,
+     "ot": false
     },
     {
      "id": "lac-lv",
@@ -2717,7 +2741,11 @@
      "home": "LV",
      "window": "Sunday 4:05 PM",
      "order": 1,
-     "kickoff": "Sun 4:05 PM"
+     "kickoff": "Sun 4:05 PM",
+     "status": "final",
+     "awayScore": 41,
+     "homeScore": 18,
+     "ot": false
     },
     {
      "id": "lar-sf",
@@ -2725,7 +2753,11 @@
      "home": "SF",
      "window": "Sunday 4:25 PM",
      "order": 1,
-     "kickoff": "Sun 4:25 PM"
+     "kickoff": "Sun 4:25 PM",
+     "status": "final",
+     "awayScore": 12,
+     "homeScore": 27,
+     "ot": false
     },
     {
      "id": "nyg-sea",
@@ -2733,7 +2765,11 @@
      "home": "SEA",
      "window": "Sunday 4:25 PM",
      "order": 2,
-     "kickoff": "Sun 4:25 PM"
+     "kickoff": "Sun 4:25 PM",
+     "status": "final",
+     "awayScore": 10,
+     "homeScore": 38,
+     "ot": false
     },
     {
      "id": "buf-gb",
@@ -2741,7 +2777,11 @@
      "home": "GB",
      "window": "Sunday night",
      "order": 1,
-     "kickoff": "Sun 8:20 PM"
+     "kickoff": "Sun 8:20 PM",
+     "status": "final",
+     "awayScore": 40,
+     "homeScore": 37,
+     "ot": false
     }
    ],
    "bets": [
@@ -2750,35 +2790,44 @@
      "who": "Liam",
      "game": "no-car",
      "text": "Panthers ML",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "ml",
       "team": "CAR"
-     }
+     },
+     "detail": "Won 52–35"
     },
     {
      "id": "w14-2",
      "who": "Liam",
      "game": "hou-was",
      "text": "Texans ML",
-     "status": "pending",
+     "status": "miss",
      "spec": {
       "kind": "ml",
       "team": "HOU"
-     }
+     },
+     "detail": "Lost 19–22"
     },
     {
      "id": "w14-3",
      "who": "Hawth",
      "game": "lac-lv",
      "text": "Ashton Jeanty 20+ receiving yds",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "player",
       "player": "Ashton Jeanty",
       "stat": "recYds",
       "op": ">=",
       "line": 20
+     },
+     "detail": "4 rec, 29 yds",
+     "progress": {
+      "current": 29,
+      "line": 20,
+      "unit": "yds",
+      "cleared": true
      }
     },
     {
@@ -2786,24 +2835,32 @@
      "who": "Hawth",
      "game": "buf-gb",
      "text": "Bills ML",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "ml",
       "team": "BUF"
-     }
+     },
+     "detail": "Won 40–37"
     },
     {
      "id": "w14-5",
      "who": "Cav",
      "game": "kc-cin",
      "text": "Joe Burrow o1.5 passing TDs",
-     "status": "pending",
+     "status": "miss",
      "spec": {
       "kind": "player",
       "player": "Joe Burrow",
       "stat": "passTD",
       "op": ">",
       "line": 1.5
+     },
+     "detail": "217 pass yds, 0 TD",
+     "progress": {
+      "current": 0,
+      "line": 1.5,
+      "unit": "pass TD",
+      "cleared": false
      }
     },
     {
@@ -2811,13 +2868,20 @@
      "who": "Cav",
      "game": "chi-mia",
      "text": "Kyle Monangai anytime TD",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "player",
       "player": "Kyle Monangai",
       "stat": "totalTD",
       "op": ">=",
       "line": 1
+     },
+     "detail": "1 TD",
+     "progress": {
+      "current": 1,
+      "line": 1,
+      "unit": "TD",
+      "cleared": true
      }
     },
     {
@@ -2825,36 +2889,45 @@
      "who": "Orion",
      "game": "den-nyj",
      "text": "Broncos ML",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "ml",
       "team": "DEN"
-     }
+     },
+     "detail": "Won 24–22"
     },
     {
      "id": "w14-8",
      "who": "Orion",
      "game": "kc-cin",
      "text": "Chiefs/Bengals o47.5",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "total",
       "side": "over",
       "line": 47.5
-     }
+     },
+     "detail": "50 total pts"
     },
     {
      "id": "w14-9",
      "who": "Jules",
      "game": "lar-sf",
      "text": "Christian McCaffrey o3.5 receptions",
-     "status": "pending",
+     "status": "miss",
      "spec": {
       "kind": "player",
       "player": "Christian McCaffrey",
       "stat": "rec",
       "op": ">",
       "line": 3.5
+     },
+     "detail": "3 rec, 37 yds",
+     "progress": {
+      "current": 3,
+      "line": 3.5,
+      "unit": "rec",
+      "cleared": false
      }
     },
     {
@@ -2862,25 +2935,33 @@
      "who": "Jules",
      "game": "chi-mia",
      "text": "Bears/Dolphins o40.5",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "total",
       "side": "over",
       "line": 40.5
-     }
+     },
+     "detail": "52 total pts"
     },
     {
      "id": "w14-11",
      "who": "Nick",
      "game": "hou-was",
      "text": "Nico Collins 60+ receiving yds",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "player",
       "player": "Nico Collins",
       "stat": "recYds",
       "op": ">=",
       "line": 60
+     },
+     "detail": "7 rec, 83 yds",
+     "progress": {
+      "current": 83,
+      "line": 60,
+      "unit": "yds",
+      "cleared": true
      }
     },
     {
@@ -2888,13 +2969,20 @@
      "who": "Nick",
      "game": "tb-bal",
      "text": "Bucky Irving anytime TD",
-     "status": "pending",
+     "status": "miss",
      "spec": {
       "kind": "player",
       "player": "Bucky Irving",
       "stat": "totalTD",
       "op": ">=",
       "line": 1
+     },
+     "detail": "No TD",
+     "progress": {
+      "current": 0,
+      "line": 1,
+      "unit": "TD",
+      "cleared": false
      }
     },
     {
@@ -2902,13 +2990,20 @@
      "who": "Neil",
      "game": "nyg-sea",
      "text": "Zach Charbonnet anytime TD",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "player",
       "player": "Zach Charbonnet",
       "stat": "totalTD",
       "op": ">=",
       "line": 1
+     },
+     "detail": "1 TD",
+     "progress": {
+      "current": 1,
+      "line": 1,
+      "unit": "TD",
+      "cleared": true
      }
     },
     {
@@ -2916,13 +3011,20 @@
      "who": "Neil",
      "game": "den-nyj",
      "text": "Jonah Coleman anytime TD",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "player",
       "player": "Jonah Coleman",
       "stat": "totalTD",
       "op": ">=",
       "line": 1
+     },
+     "detail": "1 TD",
+     "progress": {
+      "current": 1,
+      "line": 1,
+      "unit": "TD",
+      "cleared": true
      }
     },
     {
@@ -2930,13 +3032,20 @@
      "who": "Jack",
      "game": "chi-mia",
      "text": "Rome Odunze 40+ receiving yds",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "player",
       "player": "Rome Odunze",
       "stat": "recYds",
       "op": ">=",
       "line": 40
+     },
+     "detail": "4 rec, 63 yds",
+     "progress": {
+      "current": 63,
+      "line": 40,
+      "unit": "yds",
+      "cleared": true
      }
     },
     {
@@ -2944,16 +3053,24 @@
      "who": "Jack",
      "game": "den-nyj",
      "text": "RJ Harvey o3.5 receptions",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "player",
       "player": "RJ Harvey",
       "stat": "rec",
       "op": ">",
       "line": 3.5
+     },
+     "detail": "7 rec, 66 yds",
+     "progress": {
+      "current": 7,
+      "line": 3.5,
+      "unit": "rec",
+      "cleared": true
      }
     }
-   ]
+   ],
+   "updatedAt": "2026-12-15T04:53:02.000Z"
   }
  ]
 }
