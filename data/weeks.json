@@ -3075,8 +3075,8 @@
   {
    "week": 15,
    "driver": "Jack",
-   "complete": false,
-   "updatedAt": "2026-12-19T10:45:00-05:00",
+   "complete": true,
+   "updatedAt": "2026-12-22T04:52:57.000Z",
    "games": [
     {
      "id": "sea-phi",
@@ -3084,7 +3084,11 @@
      "home": "PHI",
      "window": "Saturday 5:00 PM",
      "order": 1,
-     "kickoff": "Sat 5:00 PM"
+     "kickoff": "Sat 5:00 PM",
+     "status": "final",
+     "awayScore": 25,
+     "homeScore": 17,
+     "ot": false
     },
     {
      "id": "chi-buf",
@@ -3092,7 +3096,11 @@
      "home": "BUF",
      "window": "Saturday night",
      "order": 1,
-     "kickoff": "Sat 8:20 PM"
+     "kickoff": "Sat 8:20 PM",
+     "status": "final",
+     "awayScore": 28,
+     "homeScore": 34,
+     "ot": false
     },
     {
      "id": "cin-car",
@@ -3100,7 +3108,11 @@
      "home": "CAR",
      "window": "Sunday 1:00 PM",
      "order": 1,
-     "kickoff": "Sun 1:00 PM"
+     "kickoff": "Sun 1:00 PM",
+     "status": "final",
+     "awayScore": 20,
+     "homeScore": 45,
+     "ot": false
     },
     {
      "id": "no-tb",
@@ -3108,7 +3120,11 @@
      "home": "TB",
      "window": "Sunday 1:00 PM",
      "order": 2,
-     "kickoff": "Sun 1:00 PM"
+     "kickoff": "Sun 1:00 PM",
+     "status": "final",
+     "awayScore": 32,
+     "homeScore": 20,
+     "ot": false
     },
     {
      "id": "atl-was",
@@ -3116,7 +3132,11 @@
      "home": "WAS",
      "window": "Sunday 1:00 PM",
      "order": 3,
-     "kickoff": "Sun 1:00 PM"
+     "kickoff": "Sun 1:00 PM",
+     "status": "final",
+     "awayScore": 22,
+     "homeScore": 21,
+     "ot": false
     },
     {
      "id": "cle-nyg",
@@ -3124,7 +3144,11 @@
      "home": "NYG",
      "window": "Sunday 1:00 PM",
      "order": 4,
-     "kickoff": "Sun 1:00 PM"
+     "kickoff": "Sun 1:00 PM",
+     "status": "final",
+     "awayScore": 13,
+     "homeScore": 21,
+     "ot": false
     },
     {
      "id": "jax-hou",
@@ -3132,7 +3156,11 @@
      "home": "HOU",
      "window": "Sunday 1:00 PM",
      "order": 5,
-     "kickoff": "Sun 1:00 PM"
+     "kickoff": "Sun 1:00 PM",
+     "status": "final",
+     "awayScore": 16,
+     "homeScore": 10,
+     "ot": false
     },
     {
      "id": "ind-ten",
@@ -3140,7 +3168,11 @@
      "home": "TEN",
      "window": "Sunday 1:00 PM",
      "order": 6,
-     "kickoff": "Sun 1:00 PM"
+     "kickoff": "Sun 1:00 PM",
+     "status": "final",
+     "awayScore": 14,
+     "homeScore": 20,
+     "ot": false
     },
     {
      "id": "den-lv",
@@ -3148,7 +3180,11 @@
      "home": "LV",
      "window": "Sunday 4:25 PM",
      "order": 1,
-     "kickoff": "Sun 4:25 PM"
+     "kickoff": "Sun 4:25 PM",
+     "status": "final",
+     "awayScore": 31,
+     "homeScore": 30,
+     "ot": false
     },
     {
      "id": "dal-lar",
@@ -3156,7 +3192,11 @@
      "home": "LAR",
      "window": "Sunday 4:25 PM",
      "order": 2,
-     "kickoff": "Sun 4:25 PM"
+     "kickoff": "Sun 4:25 PM",
+     "status": "final",
+     "awayScore": 23,
+     "homeScore": 30,
+     "ot": false
     },
     {
      "id": "det-min",
@@ -3164,7 +3204,11 @@
      "home": "MIN",
      "window": "Sunday night",
      "order": 1,
-     "kickoff": "Sun 8:20 PM"
+     "kickoff": "Sun 8:20 PM",
+     "status": "final",
+     "awayScore": 27,
+     "homeScore": 24,
+     "ot": false
     }
    ],
    "bets": [
@@ -3173,36 +3217,45 @@
      "who": "Cav",
      "game": "jax-hou",
      "text": "Jaguars ML",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "ml",
       "team": "JAX"
-     }
+     },
+     "detail": "Won 16–10"
     },
     {
      "id": "w15-2",
      "who": "Cav",
      "game": "det-min",
      "text": "Lions/Vikings o44.5",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "total",
       "side": "over",
       "line": 44.5
-     }
+     },
+     "detail": "51 total pts"
     },
     {
      "id": "w15-3",
      "who": "Liam",
      "game": "no-tb",
      "text": "Sean Tucker anytime TD",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "player",
       "player": "Sean Tucker",
       "stat": "totalTD",
       "op": ">=",
       "line": 1
+     },
+     "detail": "2 TD",
+     "progress": {
+      "current": 2,
+      "line": 1,
+      "unit": "TD",
+      "cleared": true
      }
     },
     {
@@ -3210,13 +3263,20 @@
      "who": "Liam",
      "game": "dal-lar",
      "text": "Blake Corum 100+ rush + rec yds",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "player",
       "player": "Blake Corum",
       "stat": "scrimYds",
       "op": ">=",
       "line": 100
+     },
+     "detail": "149 rush + 5 rec yds",
+     "progress": {
+      "current": 154,
+      "line": 100,
+      "unit": "yds",
+      "cleared": true
      }
     },
     {
@@ -3224,13 +3284,20 @@
      "who": "Hawth",
      "game": "den-lv",
      "text": "Ashton Jeanty 25+ receiving yds",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "player",
       "player": "Ashton Jeanty",
       "stat": "recYds",
       "op": ">=",
       "line": 25
+     },
+     "detail": "4 rec, 86 yds, 1 TD",
+     "progress": {
+      "current": 86,
+      "line": 25,
+      "unit": "yds",
+      "cleared": true
      }
     },
     {
@@ -3238,13 +3305,20 @@
      "who": "Hawth",
      "game": "chi-buf",
      "text": "Josh Allen anytime TD",
-     "status": "pending",
+     "status": "miss",
      "spec": {
       "kind": "player",
       "player": "Josh Allen",
       "stat": "totalTD",
       "op": ">=",
       "line": 1
+     },
+     "detail": "No TD",
+     "progress": {
+      "current": 0,
+      "line": 1,
+      "unit": "TD",
+      "cleared": false
      }
     },
     {
@@ -3252,13 +3326,20 @@
      "who": "Orion",
      "game": "cin-car",
      "text": "Joe Burrow 2+ passing TDs",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "player",
       "player": "Joe Burrow",
       "stat": "passTD",
       "op": ">=",
       "line": 2
+     },
+     "detail": "257 pass yds, 2 TD",
+     "progress": {
+      "current": 2,
+      "line": 2,
+      "unit": "pass TD",
+      "cleared": true
      }
     },
     {
@@ -3266,13 +3347,20 @@
      "who": "Orion",
      "game": "cle-nyg",
      "text": "KC Concepcion 60+ receiving yds",
-     "status": "pending",
+     "status": "miss",
      "spec": {
       "kind": "player",
       "player": "KC Concepcion",
       "stat": "recYds",
       "op": ">=",
       "line": 60
+     },
+     "detail": "2 rec, 36 yds",
+     "progress": {
+      "current": 36,
+      "line": 60,
+      "unit": "yds",
+      "cleared": false
      }
     },
     {
@@ -3280,25 +3368,33 @@
      "who": "Neil",
      "game": "cin-car",
      "text": "Bengals/Panthers o49.5",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "total",
       "side": "over",
       "line": 49.5
-     }
+     },
+     "detail": "65 total pts"
     },
     {
      "id": "w15-10",
      "who": "Neil",
      "game": "dal-lar",
      "text": "CeeDee Lamb 80+ receiving yds",
-     "status": "pending",
+     "status": "miss",
      "spec": {
       "kind": "player",
       "player": "CeeDee Lamb",
       "stat": "recYds",
       "op": ">=",
       "line": 80
+     },
+     "detail": "2 rec, 21 yds",
+     "progress": {
+      "current": 21,
+      "line": 80,
+      "unit": "yds",
+      "cleared": false
      }
     },
     {
@@ -3306,13 +3402,20 @@
      "who": "Nick",
      "game": "atl-was",
      "text": "Jayden Daniels 25+ rushing yds",
-     "status": "pending",
+     "status": "miss",
      "spec": {
       "kind": "player",
       "player": "Jayden Daniels",
       "stat": "rushYds",
       "op": ">=",
       "line": 25
+     },
+     "detail": "6 car, 21 yds",
+     "progress": {
+      "current": 21,
+      "line": 25,
+      "unit": "yds",
+      "cleared": false
      }
     },
     {
@@ -3320,13 +3423,20 @@
      "who": "Nick",
      "game": "det-min",
      "text": "Aaron Jones 10+ receiving yds",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "player",
       "player": "Aaron Jones",
       "stat": "recYds",
       "op": ">=",
       "line": 10
+     },
+     "detail": "4 rec, 21 yds",
+     "progress": {
+      "current": 21,
+      "line": 10,
+      "unit": "yds",
+      "cleared": true
      }
     },
     {
@@ -3334,13 +3444,20 @@
      "who": "Jules",
      "game": "no-tb",
      "text": "Baker Mayfield o14.5 rushing yds",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "player",
       "player": "Baker Mayfield",
       "stat": "rushYds",
       "op": ">",
       "line": 14.5
+     },
+     "detail": "4 car, 32 yds",
+     "progress": {
+      "current": 32,
+      "line": 14.5,
+      "unit": "yds",
+      "cleared": true
      }
     },
     {
@@ -3348,13 +3465,20 @@
      "who": "Jules",
      "game": "sea-phi",
      "text": "Joe Milton III o0.5 INT",
-     "status": "pending",
+     "status": "miss",
      "spec": {
       "kind": "player",
       "player": "Joe Milton",
       "stat": "passInt",
       "op": ">",
       "line": 0.5
+     },
+     "detail": "235 pass yds, 0 INT",
+     "progress": {
+      "current": 0,
+      "line": 0.5,
+      "unit": "INT",
+      "cleared": false
      }
     },
     {
@@ -3362,13 +3486,20 @@
      "who": "Jack",
      "game": "cin-car",
      "text": "Ja'Marr Chase 100+ receiving yds",
-     "status": "pending",
+     "status": "hit",
      "spec": {
       "kind": "player",
       "player": "Ja'Marr Chase",
       "stat": "recYds",
       "op": ">=",
       "line": 100
+     },
+     "detail": "9 rec, 121 yds, 1 TD",
+     "progress": {
+      "current": 121,
+      "line": 100,
+      "unit": "yds",
+      "cleared": true
      }
     },
     {
@@ -3376,13 +3507,20 @@
      "who": "Jack",
      "game": "ind-ten",
      "text": "Carnell Tate 5+ receptions",
-     "status": "pending",
+     "status": "miss",
      "spec": {
       "kind": "player",
       "player": "Carnell Tate",
       "stat": "rec",
       "op": ">=",
       "line": 5
+     },
+     "detail": "3 rec, 21 yds",
+     "progress": {
+      "current": 3,
+      "line": 5,
+      "unit": "rec",
+      "cleared": false
      }
     }
    ]
