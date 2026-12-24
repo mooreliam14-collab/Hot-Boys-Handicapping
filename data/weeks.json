@@ -3524,6 +3524,306 @@
      }
     }
    ]
+  },
+  {
+   "week": 16,
+   "driver": "Liam",
+   "complete": false,
+   "updatedAt": "2026-12-24T22:45:00.000Z",
+   "games": [
+    {
+     "id": "gb-chi",
+     "away": "GB",
+     "home": "CHI",
+     "window": "Friday 1:00 PM",
+     "order": 1,
+     "kickoff": "Fri 1:00 PM"
+    },
+    {
+     "id": "buf-den",
+     "away": "BUF",
+     "home": "DEN",
+     "window": "Friday 4:30 PM",
+     "order": 1,
+     "kickoff": "Fri 4:30 PM"
+    },
+    {
+     "id": "lar-sea",
+     "away": "LAR",
+     "home": "SEA",
+     "window": "Friday night",
+     "order": 1,
+     "kickoff": "Fri 8:15 PM"
+    },
+    {
+     "id": "cin-ind",
+     "away": "CIN",
+     "home": "IND",
+     "window": "Saturday 4:30 PM",
+     "order": 1,
+     "kickoff": "Sat 4:30 PM"
+    },
+    {
+     "id": "car-pit",
+     "away": "CAR",
+     "home": "PIT",
+     "window": "Sunday 1:00 PM",
+     "order": 1,
+     "kickoff": "Sun 1:00 PM"
+    },
+    {
+     "id": "tb-atl",
+     "away": "TB",
+     "home": "ATL",
+     "window": "Sunday 1:00 PM",
+     "order": 2,
+     "kickoff": "Sun 1:00 PM"
+    },
+    {
+     "id": "ten-lv",
+     "away": "TEN",
+     "home": "LV",
+     "window": "Sunday 4:05 PM",
+     "order": 1,
+     "kickoff": "Sun 4:05 PM"
+    },
+    {
+     "id": "sf-kc",
+     "away": "SF",
+     "home": "KC",
+     "window": "Sunday 4:25 PM",
+     "order": 1,
+     "kickoff": "Sun 4:25 PM"
+    },
+    {
+     "id": "nyg-det",
+     "away": "NYG",
+     "home": "DET",
+     "window": "Monday night",
+     "order": 1,
+     "kickoff": "Mon 8:15 PM"
+    }
+   ],
+   "bets": [
+    {
+     "id": "w16-1",
+     "who": "Liam",
+     "game": "buf-den",
+     "text": "Khalil Shakir 4+ receptions",
+     "status": "pending",
+     "spec": {
+      "kind": "player",
+      "player": "Khalil Shakir",
+      "stat": "rec",
+      "op": ">=",
+      "line": 4
+     }
+    },
+    {
+     "id": "w16-2",
+     "who": "Liam",
+     "game": "buf-den",
+     "text": "Pat Bryant 50+ receiving yds",
+     "status": "pending",
+     "spec": {
+      "kind": "player",
+      "player": "Pat Bryant",
+      "stat": "recYds",
+      "op": ">=",
+      "line": 50
+     }
+    },
+    {
+     "id": "w16-3",
+     "who": "Cav",
+     "game": "buf-den",
+     "text": "Josh Allen anytime TD",
+     "status": "pending",
+     "spec": {
+      "kind": "player",
+      "player": "Josh Allen",
+      "stat": "totalTD",
+      "op": ">=",
+      "line": 1
+     }
+    },
+    {
+     "id": "w16-4",
+     "who": "Cav",
+     "game": "gb-chi",
+     "text": "Matthew Golden anytime TD",
+     "status": "pending",
+     "spec": {
+      "kind": "player",
+      "player": "Matthew Golden",
+      "stat": "totalTD",
+      "op": ">=",
+      "line": 1
+     }
+    },
+    {
+     "id": "w16-5",
+     "who": "Orion",
+     "game": "cin-ind",
+     "text": "Tee Higgins 70+ receiving yds",
+     "status": "pending",
+     "spec": {
+      "kind": "player",
+      "player": "Tee Higgins",
+      "stat": "recYds",
+      "op": ">=",
+      "line": 70
+     }
+    },
+    {
+     "id": "w16-6",
+     "who": "Orion",
+     "game": "gb-chi",
+     "text": "Christian Watson 70+ receiving yds",
+     "status": "pending",
+     "spec": {
+      "kind": "player",
+      "player": "Christian Watson",
+      "stat": "recYds",
+      "op": ">=",
+      "line": 70
+     }
+    },
+    {
+     "id": "w16-7",
+     "who": "Jules",
+     "game": "gb-chi",
+     "text": "Caleb Williams 200+ passing yds",
+     "status": "pending",
+     "spec": {
+      "kind": "player",
+      "player": "Caleb Williams",
+      "stat": "passYds",
+      "op": ">=",
+      "line": 200
+     }
+    },
+    {
+     "id": "w16-8",
+     "who": "Jules",
+     "game": "gb-chi",
+     "text": "Jordan Love 200+ passing yds",
+     "status": "pending",
+     "spec": {
+      "kind": "player",
+      "player": "Jordan Love",
+      "stat": "passYds",
+      "op": ">=",
+      "line": 200
+     }
+    },
+    {
+     "id": "w16-9",
+     "who": "Neil",
+     "game": "car-pit",
+     "text": "Tetairoa McMillan 60+ receiving yds",
+     "status": "pending",
+     "spec": {
+      "kind": "player",
+      "player": "Tetairoa McMillan",
+      "stat": "recYds",
+      "op": ">=",
+      "line": 60
+     }
+    },
+    {
+     "id": "w16-10",
+     "who": "Neil",
+     "game": "tb-atl",
+     "text": "Sean Tucker anytime TD",
+     "status": "pending",
+     "spec": {
+      "kind": "player",
+      "player": "Sean Tucker",
+      "stat": "totalTD",
+      "op": ">=",
+      "line": 1
+     }
+    },
+    {
+     "id": "w16-11",
+     "who": "Hawth",
+     "game": "ten-lv",
+     "text": "Ashton Jeanty 25+ receiving yds",
+     "status": "pending",
+     "spec": {
+      "kind": "player",
+      "player": "Ashton Jeanty",
+      "stat": "recYds",
+      "op": ">=",
+      "line": 25
+     }
+    },
+    {
+     "id": "w16-12",
+     "who": "Hawth",
+     "game": "sf-kc",
+     "text": "Christian McCaffrey 30+ receiving yds",
+     "status": "pending",
+     "spec": {
+      "kind": "player",
+      "player": "Christian McCaffrey",
+      "stat": "recYds",
+      "op": ">=",
+      "line": 30
+     }
+    },
+    {
+     "id": "w16-13",
+     "who": "Jack",
+     "game": "nyg-det",
+     "text": "Malik Nabers 50+ receiving yds",
+     "status": "pending",
+     "spec": {
+      "kind": "player",
+      "player": "Malik Nabers",
+      "stat": "recYds",
+      "op": ">=",
+      "line": 50
+     }
+    },
+    {
+     "id": "w16-14",
+     "who": "Jack",
+     "game": "lar-sea",
+     "text": "Jaxon Smith-Njigba 90+ receiving yds",
+     "status": "pending",
+     "spec": {
+      "kind": "player",
+      "player": "Jaxon Smith-Njigba",
+      "stat": "recYds",
+      "op": ">=",
+      "line": 90
+     }
+    },
+    {
+     "id": "w16-15",
+     "who": "Nick",
+     "game": "buf-den",
+     "text": "Bills ML",
+     "status": "pending",
+     "spec": {
+      "kind": "ml",
+      "team": "BUF"
+     }
+    },
+    {
+     "id": "w16-16",
+     "who": "Nick",
+     "game": "lar-sea",
+     "text": "Seahawks ML",
+     "status": "pending",
+     "spec": {
+      "kind": "ml",
+      "team": "SEA"
+     }
+    }
+   ]
   }
  ]
 }
